@@ -1,1 +1,2 @@
-# Calculator by Feature A
+# Smart Calculator App
+A simple command-line calculator written in Python.
